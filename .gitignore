@@ -1,0 +1,20 @@
+.env
+*.db
+__pycache__/
+.pytest_cache/
+.venv/
+node_modules/
+dist/
+storage/*
+!storage/.gitkeep
+.env.*
+backend/.env
+frontend/.env
+
+# Local runtime & secrets
+.env
+.env.*
+!.env.example
+storage/
+*.sqlite*
+*.db
